@@ -65,8 +65,7 @@ const Calculator = () => {
   
   <div className="w-2/3 bg-transparent rounded-lg px-4 py-3">
     <h5 className="text-sm font-semibold text-gray-800">
-      Note: Use parenthesis for 
-    </h5>
+      Note: Use (  ) for<button className='bg-orange-200 hover:bg-amber-600 text-transparent font-bold w-5 rounded-2xl ml-1 mr-1'>.</button>operations</h5>
   </div>
 
   
@@ -95,9 +94,9 @@ const Calculator = () => {
                               <div className="w-[60%] bg-transparent border-2 rounded-lg p-4 text-right text-2xl h-full flex flex-col justify-center">
                                 <div className="grid grid-cols-3 gap-4">
                                   
-                                  <button onClick={()=>getExpression("sin")} className="bg-emerald-500 hover:bg-emerald-600 text-white font-bold py-3 rounded-lg">sin</button>
-                                  <button onClick={()=>getExpression("cos")} className="bg-emerald-500 hover:bg-emerald-600 text-white font-bold py-3 rounded-lg">cos</button>
-                                  <button onClick={()=>getExpression("tan")} className="bg-emerald-500 hover:bg-emerald-600 text-white font-bold py-3 rounded-lg">tan</button>
+                                  <button onClick={()=>getExpression("sin")} className="bg-orange-200 hover:bg-amber-600 text-black font-bold py-3 rounded-lg">sin</button>
+                                  <button onClick={()=>getExpression("cos")} className="bg-orange-200 hover:bg-amber-600 text-black font-bold py-3 rounded-lg">cos</button>
+                                  <button onClick={()=>getExpression("tan")} className="bg-orange-200 hover:bg-amber-600 text-black  font-bold py-3 rounded-lg">tan</button>
                                   
                                   
                                   <button className="bg-gray-300 hover:bg-gray-400 text-black font-bold py-3 rounded-lg" onClick={()=>getExpression("1")}>1</button>
@@ -133,9 +132,9 @@ const Calculator = () => {
                                   
                                   
                                   <button className="bg-emerald-500 hover:bg-emerald-600 text-white font-bold py-3 rounded-lg"onClick={()=>getExpression("%")}>%</button>
-                                  <button className="bg-emerald-500 hover:bg-emerald-600 text-white font-bold py-3 rounded-lg"onClick={()=>getExpression("^")}>^</button>
-                                  <button className="bg-emerald-500 hover:bg-emerald-600 text-white font-bold py-3 rounded-lg"onClick={()=>getExpression("√")}>√</button>
-                                  <button className="bg-emerald-500 hover:bg-emerald-600 text-white font-bold py-3 rounded-lg"onClick={()=>getExpression("log")}>log</button>
+                                  <button className="bg-orange-200 hover:bg-amber-600 text-black font-bold py-3 rounded-lg"onClick={()=>getExpression("^")}>^</button>
+                                  <button className="bg-orange-200 hover:bg-amber-600 text-black font-bol py-3 rounded-lg"onClick={()=>getExpression("√")}>√</button>
+                                  <button className="bg-orange-200 hover:bg-amber-600 text-black font-bold py-3 rounded-lg"onClick={()=>getExpression("log")}>log</button>
                                 </div>
                               </div>
 
